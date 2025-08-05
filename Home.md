@@ -6,6 +6,16 @@ SafeSocial is a social media platform that is designed for kids, teens and adult
 We are on a mission to revolutionise the social media industry by integrating AI moderation, and adding safeguards for kids and teens.
 So, lets dive into what this project is about.
 
+
+
+
+
+
+
+
+
+
+
 MIT License
 
 Copyright (c) 2025 Ryan Turner
